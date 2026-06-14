@@ -7,5 +7,5 @@ const isGitHubPages = process.env.DEPLOY_ENV === 'GH_PAGES';
 // Export Vite configuration
 export default defineConfig({
   plugins: [react()],
-  base: isGitHubPages ? '/DsaVisualizer/' : '/',
+  base: isGitHubPages ? '/DSA-Visualizer/' : '/',
 });
