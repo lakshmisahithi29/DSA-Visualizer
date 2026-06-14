@@ -312,7 +312,7 @@ const Trees = () => {
       ctx.beginPath();
       ctx.moveTo(node.x, node.y);
       ctx.lineTo(node.left.x, node.left.y);
-      ctx.strokeStyle = '#4B5563';
+      ctx.strokeStyle = '#1f2744';
       ctx.stroke();
       drawTree(ctx, node.left);
     }
@@ -321,7 +321,7 @@ const Trees = () => {
       ctx.beginPath();
       ctx.moveTo(node.x, node.y);
       ctx.lineTo(node.right.x, node.right.y);
-      ctx.strokeStyle = '#4B5563';
+      ctx.strokeStyle = '#1f2744';
       ctx.stroke();
       drawTree(ctx, node.right);
     }
@@ -329,7 +329,7 @@ const Trees = () => {
     // Draw node with animation for current traversal
     ctx.beginPath();
     ctx.arc(node.x, node.y, 20, 0, 2 * Math.PI);
-    ctx.fillStyle = currentNode === node.value ? '#FBBF24' : '#3B82F6';
+    ctx.fillStyle = currentNode === node.value ? '#ffe600' : '#00e5ff';
     ctx.fill();
     ctx.fillStyle = '#FFFFFF';
     ctx.textAlign = 'center';
@@ -337,7 +337,7 @@ const Trees = () => {
     ctx.fillText(node.value.toString(), node.x, node.y);
 
     // Draw height value
-    ctx.fillStyle = '#9CA3AF';
+    ctx.fillStyle = '#93a5d0';
     ctx.font = '12px Arial';
     ctx.fillText(`h=${node.height}`, node.x, node.y + 30);
   };
@@ -486,8 +486,8 @@ const Trees = () => {
               datasets: [
                 {
                   data: pieData[operationType] || pieData.inorder,
-                  backgroundColor: ['#34D399', '#F87171', '#FBBF24', '#3B82F6'],
-                  hoverBackgroundColor: ['#34D399', '#F87171', '#FBBF24', '#3B82F6'],
+                  backgroundColor: ['#00e5ff', '#ff2d95', '#ffe600', '#00e5ff'],
+                  hoverBackgroundColor: ['#00e5ff', '#ff2d95', '#ffe600', '#00e5ff'],
                 },
               ],
             }}

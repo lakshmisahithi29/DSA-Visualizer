@@ -56,7 +56,7 @@ const LinkedList = () => {
       // Draw node
       ctx.beginPath();
       ctx.arc(node.x, node.y, 20, 0, Math.PI * 2);
-      ctx.fillStyle = animatingNode === i ? '#22c55e' : '#1f2937';
+      ctx.fillStyle = animatingNode === i ? '#00e5ff' : '#111832';
       ctx.fill();
       ctx.stroke();
 

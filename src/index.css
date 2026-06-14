@@ -1,3 +1,166 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* =============================
+   Neon Superhero Theme
+   ============================= */
+:root {
+  --bg: #070b1a;
+  --panel: rgba(17, 24, 50, 0.92);
+  --panel-2: rgba(31, 39, 68, 0.92);
+  --border: rgba(0, 229, 255, 0.36);
+
+  --text: rgba(255, 255, 255, 0.95);
+  --muted: rgba(255, 255, 255, 0.72);
+
+  /* Accents (Neon superhero) */
+  --primary: #00e5ff; /* cyan */
+  --primary-2: #ff2d95; /* magenta */
+  --warn: #ffe600; /* yellow */
+  --danger: #ff2d95; /* magenta */
+  --success: #00e5ff;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background:
+    linear-gradient(135deg, rgba(255, 45, 149, 0.12), transparent 34%),
+    linear-gradient(315deg, rgba(0, 229, 255, 0.13), transparent 38%),
+    var(--bg);
+  color: var(--text);
+}
+
+/* Theme utility classes (works even if Tailwind tokens aren’t used yet) */
+.bg-theme {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 45, 149, 0.28), transparent 28rem),
+    radial-gradient(circle at 88% 0%, rgba(0, 229, 255, 0.24), transparent 26rem),
+    linear-gradient(180deg, rgba(255, 230, 0, 0.05), transparent 24rem),
+    var(--bg);
+}
+
+.bg-panel {
+  background: var(--panel);
+}
+
+.bg-panel-2 {
+  background: var(--panel-2);
+}
+
+.text-theme {
+  color: var(--text);
+}
+
+.text-muted {
+  color: var(--muted);
+}
+
+.border-theme {
+  border-color: var(--border);
+}
+
+.neon-surface {
+  background: linear-gradient(145deg, rgba(17, 24, 50, 0.96), rgba(7, 11, 26, 0.92));
+  border: 1px solid rgba(0, 229, 255, 0.28);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.neon-text {
+  color: var(--primary);
+  text-shadow: 0 0 14px rgba(0, 229, 255, 0.38);
+}
+
+.neon-title {
+  background: linear-gradient(90deg, #00e5ff 0%, #ff2d95 48%, #ffe600 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 30px rgba(255, 45, 149, 0.22);
+}
+
+.neon-card {
+  background:
+    linear-gradient(145deg, rgba(17, 24, 50, 0.92), rgba(7, 11, 26, 0.96)) padding-box,
+    linear-gradient(135deg, rgba(0, 229, 255, 0.85), rgba(255, 45, 149, 0.72), rgba(255, 230, 0, 0.74)) border-box;
+  border: 1px solid transparent;
+  box-shadow: 0 0 24px rgba(0, 229, 255, 0.12), 0 0 34px rgba(255, 45, 149, 0.08);
+}
+
+/* =============================
+   Subtle Neon Animations
+   ============================= */
+
+@keyframes neon-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.35)) drop-shadow(0 0 14px rgba(0, 229, 255, 0.18));
+  }
+  50% {
+    filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.55)) drop-shadow(0 0 22px rgba(255, 45, 149, 0.22));
+  }
+}
+
+@keyframes neon-shimmer {
+  0% {
+    transform: translateX(-35%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(35%);
+    opacity: 0;
+  }
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.neon-glow {
+  animation: neon-glow 2.8s ease-in-out infinite;
+}
+
+.neon-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: 0;
+  width: 40%;
+  height: 180%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(0, 229, 255, 0.26) 40%,
+    rgba(255, 45, 149, 0.26) 60%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-35%);
+  animation: neon-shimmer 2.2s ease-in-out infinite;
+}
+
+/* Accessible: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .neon-glow,
+  .neon-shimmer::after {
+    animation: none !important;
+  }
+}
+

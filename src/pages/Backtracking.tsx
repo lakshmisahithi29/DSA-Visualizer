@@ -392,7 +392,7 @@ const Backtracking = () => {
                   key={`${i}-${j}`} 
                   className={`aspect-square rounded ${(i + j) % 2 === 0 ? 'bg-gray-600' : 'bg-gray-700'} flex items-center justify-center`}
                   animate={{ 
-                    backgroundColor: cell === 1 ? '#10B981' : (i + j) % 2 === 0 ? '#4B5563' : '#374151',
+                    backgroundColor: cell === 1 ? '#00e5ff' : (i + j) % 2 === 0 ? '#1f2744' : '#111832',
                     scale: cell === 1 ? [1, 1.1, 1] : 1
                   }}
                   transition={{ duration: 0.3 }}
@@ -500,7 +500,7 @@ function isSafe(board, row, col) {
                     key={`${i}-${j}`} 
                     className={`aspect-square rounded ${isEvenBox ? 'bg-gray-600' : 'bg-gray-700'} flex items-center justify-center`}
                     animate={{ 
-                      backgroundColor: num !== 0 ? '#FBBF24' : isEvenBox ? '#4B5563' : '#374151',
+                      backgroundColor: num !== 0 ? '#ffe600' : isEvenBox ? '#1f2744' : '#111832',
                       scale: num !== 0 ? [1, 1.05, 1] : 1
                     }}
                     transition={{ duration: 0.3 }}
@@ -829,10 +829,10 @@ console.log("Selected Items:", solution);
                         transform: 'translate(-50%, -50%)'
                       }}
                       animate={{ 
-                        backgroundColor: graphColors[i] === 0 ? '#EF4444' : 
-                                        graphColors[i] === 1 ? '#10B981' : 
-                                        graphColors[i] === 2 ? '#3B82F6' : 
-                                        '#6B7280'
+                        backgroundColor: graphColors[i] === 0 ? '#ff2d95' : 
+                                        graphColors[i] === 1 ? '#00e5ff' : 
+                                        graphColors[i] === 2 ? '#00e5ff' : 
+                                        '#323a5c'
                       }}
                       transition={{ duration: 0.5 }}
                     >

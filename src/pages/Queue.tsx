@@ -143,7 +143,7 @@ const Queue = () => {
     // Draw queue container
     ctx.beginPath();
     ctx.rect(30, 100, 740, 100);
-    ctx.strokeStyle = '#4a5568';
+    ctx.strokeStyle = '#323a5c';
     ctx.stroke();
 
     // Draw items
@@ -153,7 +153,7 @@ const Queue = () => {
       // Draw item box
       ctx.beginPath();
       ctx.rect(item.x - 30, item.y - 30, 60, 60);
-      ctx.fillStyle = animatingItem === i ? '#22c55e' : '#1f2937';
+      ctx.fillStyle = animatingItem === i ? '#00e5ff' : '#111832';
       ctx.fill();
       ctx.strokeStyle = 'white';
       ctx.stroke();
@@ -165,7 +165,7 @@ const Queue = () => {
       ctx.fillText(item.value.toString(), item.x, item.y + 6);
       
       if (queueType === 'priority' && item.priority !== undefined) {
-        ctx.fillStyle = '#f59e0b';
+        ctx.fillStyle = '#ffe600';
         ctx.font = '12px Arial';
         ctx.fillText(`P:${item.priority}`, item.x, item.y - 20);
       }
@@ -173,20 +173,20 @@ const Queue = () => {
       // Draw front/rear indicators
       if (queueType === 'circular') {
         if (i === front) {
-          ctx.fillStyle = '#60a5fa';
+          ctx.fillStyle = '#00e5ff';
           ctx.fillText('Front', item.x, item.y - 40);
         }
         if (i === rear) {
-          ctx.fillStyle = '#f87171';
+          ctx.fillStyle = '#ff2d95';
           ctx.fillText('Rear', item.x, item.y - 40);
         }
       } else {
         if (i === 0) {
-          ctx.fillStyle = '#60a5fa';
+          ctx.fillStyle = '#00e5ff';
           ctx.fillText('Front', item.x, item.y - 40);
         }
         if (i === items.length - 1) {
-          ctx.fillStyle = '#f87171';
+          ctx.fillStyle = '#ff2d95';
           ctx.fillText('Rear', item.x, item.y - 40);
         }
       }
@@ -194,7 +194,7 @@ const Queue = () => {
 
     // Draw operation indicator
     if (operation) {
-      ctx.fillStyle = '#22c55e';
+      ctx.fillStyle = '#00e5ff';
       ctx.font = '20px Arial';
       ctx.fillText(operation.toUpperCase(), 400, 50);
     }
@@ -202,7 +202,7 @@ const Queue = () => {
     // Draw circular connection for circular queue
     if (queueType === 'circular' && items.length > 0) {
       ctx.beginPath();
-      ctx.strokeStyle = '#4a5568';
+      ctx.strokeStyle = '#323a5c';
       ctx.moveTo(770, 150);
       ctx.bezierCurveTo(790, 150, 790, 50, 30, 50);
       ctx.lineTo(30, 150);

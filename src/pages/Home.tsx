@@ -89,10 +89,11 @@ const Home = () => {
     <div className="min-h-screen py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <h1 className="text-4xl font-bold text-white mb-4">
+          <h1 className="text-4xl font-bold neon-title mb-4">
             Welcome to DSA Visualizer
           </h1>
-          <p className="text-xl text-gray-300 mb-12">
+          <div className="mx-auto mb-6 h-1 w-64 rounded-full bg-gradient-to-r from-cyan-400 via-pink-500 to-yellow-400 shadow-neon" />
+          <p className="text-xl text-gray-100 mb-12">
             Interactive visualizations to help you understand Data Structures and Algorithms
           </p>
         </div>
@@ -107,23 +108,23 @@ const Home = () => {
             >
               <Link
                 to={algo.path}
-                className="block bg-gray-800 rounded-lg p-6 hover:bg-gray-700 transition duration-300"
+                className="group block neon-card rounded-lg p-6 transition duration-300 hover:-translate-y-1 hover:shadow-neon"
               >
-                <div className="flex items-center justify-center mb-4 text-blue-500">
+                <div className="flex items-center justify-center mb-4 text-cyan-400 transition-colors group-hover:text-yellow-400">
                   {algo.icon}
                 </div>
-                <h2 className="text-xl font-semibold text-white text-center mb-2">
+                <h2 className="text-xl font-semibold text-white text-center mb-2 group-hover:text-pink-400">
                   {algo.name}
                 </h2>
-                <p className="text-gray-400 text-center">{algo.description}</p>
+                <p className="text-gray-200 text-center">{algo.description}</p>
               </Link>
             </motion.div>
           ))}
         </div>
 
         {/* Contact Section */}
-        <div className="mt-20 bg-gray-800 rounded-lg p-8">
-          <h2 className="text-3xl font-bold text-white text-center mb-8">Contact Me</h2>
+        <div className="mt-20 neon-card rounded-lg p-8">
+          <h2 className="text-3xl font-bold neon-title text-center mb-8">Contact Me</h2>
           
           <div className="grid grid-cols-1 gap-12">
             {/* Social Links */}
@@ -131,26 +132,26 @@ const Home = () => {
             {/* Social Links */}
             <div className="flex space-x-6 ustify-center ">
               <a 
-                href="https://github.com/Divyanshi01615" 
+                href="https://github.com/lakshmisahithi29" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="flex items-center space-x-3 text-gray-300 hover:text-blue-400 transition-colors"
+                className="flex items-center space-x-3 text-gray-200 hover:text-cyan-400 transition-colors"
               >
                 <Github className="h-6 w-6" />
                 <span>GitHub</span>
               </a>
               <a 
-                href="https://www.linkedin.com/in/divyanshi-singh-bhadauriya-47592b283/" 
+                href="https://www.linkedin.com/in/mandadilakshmisahithi/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="flex items-center space-x-3 text-gray-300 hover:text-blue-400 transition-colors"
+                className="flex items-center space-x-3 text-gray-200 hover:text-pink-400 transition-colors"
               >
                 <Linkedin className="h-6 w-6" />
                 <span>LinkedIn</span>
               </a>
               <a 
-                href="mailto:singhbhadauriyadivyanshi@gmail.com" 
-                className="flex items-center space-x-3 text-gray-300 hover:text-blue-400 transition-colors"
+                href="mailto:mlakshmisahithi2906@gmail.com" 
+                className="flex items-center space-x-3 text-gray-200 hover:text-yellow-400 transition-colors"
               >
                 <Mail className="h-6 w-6" />
                 <span>Email</span>
@@ -160,8 +161,8 @@ const Home = () => {
           </div>
           {/* Profile Info */}
           <div className="mt-8 text-center">
-            <h3 className="text-2xl font-bold text-white">Divyanshi Singh Bhadauriya</h3>
-            <p className="text-gray-300 mt-2">All Rights Reserved</p>
+            
+            <p className="text-gray-200 mt-2">Copyright © 2025 sahithi. All rights reserved. </p>
           </div>
         </div>
       </div>

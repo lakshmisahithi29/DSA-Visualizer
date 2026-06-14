@@ -232,7 +232,7 @@ const Greedy = () => {
           cx={x}
           cy={y}
           r={20}
-          fill="#4B5563"
+          fill="#1f2744"
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
           transition={{ duration: 0.3 }}
@@ -252,7 +252,7 @@ const Greedy = () => {
               y1={y + 20}
               x2={x - spacing}
               y2={y + 60}
-              stroke="#6B7280"
+              stroke="#323a5c"
               strokeWidth="2"
             />
             {renderHuffmanTree(node.left, x - spacing, y + 80, level + 1)}
@@ -265,7 +265,7 @@ const Greedy = () => {
               y1={y + 20}
               x2={x + spacing}
               y2={y + 60}
-              stroke="#6B7280"
+              stroke="#323a5c"
               strokeWidth="2"
             />
             {renderHuffmanTree(node.right, x + spacing, y + 80, level + 1)}
@@ -443,10 +443,10 @@ const Greedy = () => {
                       opacity: 1,
                       y: index * 40,
                       backgroundColor: activity.selected 
-                        ? '#10B981' 
+                        ? '#00e5ff' 
                         : index === currentStep 
-                        ? '#FBBF24' 
-                        : '#3B82F6'
+                        ? '#ffe600' 
+                        : '#00e5ff'
                     }}
                     exit={{ opacity: 0 }}
                     className="absolute h-8 rounded-md"
@@ -491,10 +491,10 @@ const Greedy = () => {
                       scale: 1,
                       opacity: 1,
                       backgroundColor: item.selected 
-                        ? '#10B981' 
+                        ? '#00e5ff' 
                         : index === currentStep 
-                        ? '#FBBF24' 
-                        : '#3B82F6'
+                        ? '#ffe600' 
+                        : '#00e5ff'
                     }}
                   >
                     <div className="text-white">
@@ -538,10 +538,10 @@ const Greedy = () => {
                       scale: 1,
                       opacity: 1,
                       backgroundColor: job.selected 
-                        ? '#10B981' 
+                        ? '#00e5ff' 
                         : index === currentStep 
-                        ? '#FBBF24' 
-                        : '#3B82F6'
+                        ? '#ffe600' 
+                        : '#00e5ff'
                     }}
                   >
                     <div className="text-white">

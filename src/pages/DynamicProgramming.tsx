@@ -279,8 +279,8 @@ const DynamicProgramming = () => {
                     animate={{ 
                       opacity: 1,
                       backgroundColor: currentCell && currentCell[0] === i && currentCell[1] === j 
-                        ? '#FBBF24' 
-                        : cell > 0 ? '#10B981' : '#3B82F6'
+                        ? '#ffe600' 
+                        : cell > 0 ? '#00e5ff' : '#00e5ff'
                     }}
                     className="w-12 h-12 text-center border border-gray-700 text-white"
                   >
@@ -581,8 +581,8 @@ const DynamicProgramming = () => {
                       animate={{ 
                         scale: 1,
                         backgroundColor: index === currentIndex 
-                          ? '#FBBF24' // yellow
-                          : value > 0 ? '#10B981' : '#3B82F6' // green or blue
+                          ? '#ffe600' // yellow
+                          : value > 0 ? '#00e5ff' : '#00e5ff' // green or blue
                       }}
                       className="w-12 h-12 rounded-lg flex items-center justify-center text-white"
                     >

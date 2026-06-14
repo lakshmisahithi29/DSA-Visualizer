@@ -4,15 +4,15 @@ import { Play, Pause, RotateCcw } from 'lucide-react';
 // Simplified algorithm categories focusing on sorting and searching
 const algorithmCategories = {
   sorting: [
-    { name: 'Bubble Sort', complexity: 'O(n²)', color: '#3b82f6' },
-    { name: 'Selection Sort', complexity: 'O(n²)', color: '#3b82f6' },
-    { name: 'Insertion Sort', complexity: 'O(n²)', color: '#3b82f6' },
-    { name: 'Merge Sort', complexity: 'O(n log n)', color: '#3b82f6' },
-    { name: 'Quick Sort', complexity: 'O(n log n)', color: '#3b82f6' }
+    { name: 'Bubble Sort', complexity: 'O(n²)', color: '#00e5ff' },
+    { name: 'Selection Sort', complexity: 'O(n²)', color: '#00e5ff' },
+    { name: 'Insertion Sort', complexity: 'O(n²)', color: '#00e5ff' },
+    { name: 'Merge Sort', complexity: 'O(n log n)', color: '#00e5ff' },
+    { name: 'Quick Sort', complexity: 'O(n log n)', color: '#00e5ff' }
   ],
   searching: [
-    { name: 'Linear Search', complexity: 'O(n)', color: '#ef4444' },
-    { name: 'Binary Search', complexity: 'O(log n)', color: '#ef4444' }
+    { name: 'Linear Search', complexity: 'O(n)', color: '#ff2d95' },
+    { name: 'Binary Search', complexity: 'O(log n)', color: '#ff2d95' }
   ]
 };
 
@@ -230,7 +230,7 @@ const AlgorithmRace: React.FC = () => {
     canvas.width = canvas.offsetWidth;
     canvas.height = canvas.offsetHeight;
 
-    ctx.fillStyle = '#111827';
+    ctx.fillStyle = '#070b1a';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
     const padding = 20;
@@ -259,7 +259,7 @@ const AlgorithmRace: React.FC = () => {
     const category = Object.entries(algorithmCategories).find(([_, algos]) => 
       algos.some(algo => algo.name === algoName)
     )?.[0];
-    const color = category === 'sorting' ? '#3b82f6' : '#ef4444';
+    const color = category === 'sorting' ? '#00e5ff' : '#ff2d95';
 
     // Draw bars
     currentStep.forEach((value, index) => {
